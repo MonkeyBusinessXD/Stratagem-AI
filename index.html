@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Stratagem — Doubles Strategy Coach</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-mark" aria-hidden="true">S</div>
+    <div>
+      <p class="eyebrow">POKÉMON DOUBLES STRATEGY</p>
+      <h1>STRATAGEM</h1>
+    </div>
+    <span class="status"><span class="status-dot"></span> Prototype</span>
+  </header>
+
+  <main>
+    <section class="welcome panel">
+      <p class="eyebrow">YOUR STRATEGY, ANALYZED</p>
+      <h2>Think ahead. Play with a plan.</h2>
+      <p class="intro">Stratagem is being built to help analyze teams, evaluate leads, compare battle decisions, and explain the reasoning behind its advice.</p>
+    </section>
+
+    <section class="workspace">
+      <article class="panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / TEAM ANALYSIS</p>
+            <h2>Bring your team</h2>
+          </div>
+          <span class="step-number">01</span>
+        </div>
+        <p class="muted">The team importer and analysis engine will be added in a later milestone.</p>
+        <label class="file-picker" for="team-file">Choose a Doubles Dojo save JSON</label>
+        <input id="team-file" type="file" accept=".json,application/json">
+        <p id="file-status" class="file-status" role="status">No file selected.</p>
+      </article>
+
+      <article class="panel coach-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / COACH'S DESK</p>
+            <h2>Strategic insight</h2>
+          </div>
+          <span class="step-number">02</span>
+        </div>
+        <div class="coach-placeholder">
+          <div class="metagross-symbol" aria-hidden="true">✦</div>
+          <h3>Stratagem is under construction.</h3>
+          <p class="muted">This space will eventually show team reports, lead recommendations, battle analysis, and coaching explanations.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel roadmap">
+      <p class="eyebrow">CURRENT MILESTONE</p>
+      <h2>Building the foundation</h2>
+      <ul>
+        <li class="complete">Project repository created</li>
+        <li class="current">Starter website files</li>
+        <li>Pokémon data and analysis engine</li>
+        <li>Cloud backend</li>
+        <li>Language-model connection</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Stratagem is an independent fan project and is not affiliated with Nintendo, Game Freak, or The Pokémon Company.</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
